@@ -41,6 +41,7 @@
       },
       "original": {
         "owner": "TatuMon",
+        "ref": "v0.0.1",
         "repo": "agentic-nix",
         "type": "github"
       }
