@@ -1,0 +1,6 @@
+{ ... }:
+{
+  programs.pistol = {
+    enable = true;
+  };
+}
