@@ -76,7 +76,6 @@
           ./newsboat
           ./aerospace
           ./screencapture
-          ./pistol
           ./ranger
           ./agentic
           ./tinycast

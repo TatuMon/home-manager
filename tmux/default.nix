@@ -56,6 +56,7 @@
 
       setw -g pane-base-index 1
       set -g repeat-time 1000
+      set -g allow-passthrough on
     '';
   };
 }
