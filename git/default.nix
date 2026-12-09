@@ -19,6 +19,7 @@ in
     enable = true;
     settings = {
       user.name = "tatumon";
+      user.email = "tatumonar@proton.me";
       init.defaultBranch = "main";
       core.editor = "nvim";
       alias.stashall = "stash --include-untracked";
