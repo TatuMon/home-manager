@@ -29,20 +29,15 @@
     agentic-nix = {
       url = "github:TatuMon/agentic-nix/v0.0.1";
     };
+    wallpapers = {
+      url = "github:TatuMon/wallpapers";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
-    {
-      nixpkgs,
-      nixpkgs-unstable,
-      nixvim,
-      home-manager,
-      agenix,
-      caddy-nix,
-      screencapture,
-      agentic-nix,
-      ...
-    }:
+    inputs:
+    with inputs;
     let
       pkgs = import nixpkgs {
         config.allowUnfree = true;
@@ -61,6 +56,7 @@
           inherit caddy-nix;
           inherit screencapture;
           inherit agentic-nix;
+          inherit wallpapers;
         };
         modules = [
           ./home.nix
@@ -79,6 +75,7 @@
           ./ranger
           ./agentic
           ./tinycast
+          ./wallpapers
         ];
       };
     };
