@@ -1,4 +1,4 @@
-{ unstablePkgs, ... }:
+{ unstablePkgs, lib, ... }:
 {
   programs.kitty = {
     enable = true;
@@ -7,5 +7,8 @@
       package = unstablePkgs.nerd-fonts.atkynson-mono;
     };
     package = unstablePkgs.kitty;
+    darwinLaunchOptions = lib.optionals unstablePkgs.stdenv.hostPlatform.isDarwin [
+      "--title 'ナビ'" # NAVI
+    ];
   };
 }
