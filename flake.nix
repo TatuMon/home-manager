@@ -27,7 +27,7 @@
       };
     };
     agentic-nix = {
-      url = "github:TatuMon/agentic-nix/v0.0.1";
+      url = "github:TatuMon/agentic-nix/v0.1.0";
     };
     wallpapers = {
       url = "github:TatuMon/wallpapers";

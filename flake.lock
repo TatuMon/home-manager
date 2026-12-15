@@ -32,16 +32,16 @@
         "gga-nix": "gga-nix"
       },
       "locked": {
-        "lastModified": 1796830208,
-        "narHash": "sha256-7dKHNyEo7tr0PORRpCQxq0rFVbSsEJnRW5Syz19axBI=",
+        "lastModified": 1797272036,
+        "narHash": "sha256-e4RCc96oNwt+pEIE/BuYIuvjekarzQV60471dBTWYbU=",
         "owner": "TatuMon",
         "repo": "agentic-nix",
-        "rev": "9cdd88a23e52d5e9d40fcd53397e86c1fb3b125f",
+        "rev": "503f30a06db1b59f969965b72be9e43c04d17282",
         "type": "github"
       },
       "original": {
         "owner": "TatuMon",
-        "ref": "v0.0.1",
+        "ref": "v0.1.0",
         "repo": "agentic-nix",
         "type": "github"
       }
