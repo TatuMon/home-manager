@@ -12,7 +12,7 @@
         extraConfig = ''
           set -g @tmux-gruvbox "dark"
           set -g @tmux-gruvbox-left-status-a '#S'
-          set -g @tmux-gruvbox-right-status-x '%a %m/%d/%Y'
+          set -g @tmux-gruvbox-right-status-x '%a %d/%m/%Y'
           set -g @tmux-gruvbox-right-status-z '#h #{tmux_mode_indicator}'
         '';
       }
