@@ -76,6 +76,7 @@
           ./agentic
           ./tinycast
           ./wallpapers
+          ./nix-shells
         ];
       };
     };
