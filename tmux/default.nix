@@ -21,6 +21,9 @@
         extraConfig = ''
           set -g @session_manager_key 's'
           set -g @sessionizer_key 'g'
+
+          set -g @session_manager_height '50%'
+          set -g @session_manager_width '60%'
         '';
       }
       {
