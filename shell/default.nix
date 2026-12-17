@@ -83,5 +83,6 @@ in
     trash-cli
     tldr
     eza
+    tree
   ];
 }

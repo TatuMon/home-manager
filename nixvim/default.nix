@@ -3,6 +3,7 @@
 {
   imports = [
     nixvim.homeModules.nixvim
+    (import ./clangd-config.nix)
   ];
 
   programs.nixvim = {
