@@ -47,7 +47,6 @@
       }
     ];
     extraConfig = ''
-      set -g default-command /bin/zsh
       setw -g mouse on
 
       bind h select-pane -L
