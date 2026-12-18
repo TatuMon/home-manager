@@ -9,7 +9,20 @@ let
   isZshEnabled = config.home.shell.enableZshIntegration;
 in
 {
-  home.shell.enableZshIntegration = true;
+  home = {
+    shell.enableZshIntegration = true;
+    sessionPath = [
+      "${config.home.homeDirectory}/.nix-profile/bin"
+    ];
+    packages = with pkgs; [
+      just
+      fzf
+      trash-cli
+      tldr
+      eza
+      tree
+    ];
+  };
 
   programs.zsh = {
     enable = isZshEnabled;
@@ -76,13 +89,4 @@ in
   programs.ripgrep.enable = true;
   programs.fd.enable = true;
   programs.fastfetch = import ./fastfetch.nix;
-
-  home.packages = with pkgs; [
-    just
-    fzf
-    trash-cli
-    tldr
-    eza
-    tree
-  ];
 }
